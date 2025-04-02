@@ -1,4 +1,4 @@
-## Commande /pipedebug : 
+## Commande /pipedebug
 ** **
 > La commande ``/pipedebug`` est utile lorsque vous développer un plugin. elle permet d'afficher dans le chat chaque communication via le plugin, ce qui permet de simplifier la recherche de bug lorsque vous programmez ou bien de trouver comment interagir avec un plugin qui utilise PipeCommunicator mais qui n'a pas mis en place de communications
 ** **
